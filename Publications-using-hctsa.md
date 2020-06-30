@@ -3,6 +3,8 @@ This page lists publications that have used _hctsa_
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Evaluate the underlying causes of essential tremor suppression.
+  - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.06.23.165498).
 * Assess stress-induced changes in astrocyte calcium dynamics.
   - [&#x1F4D7; Paper in _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
 * Assess the stress controllability of neurons from their activity time series.
