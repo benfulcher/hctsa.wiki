@@ -1,6 +1,6 @@
 This page lists publications that have used _hctsa_
 
-(Do let me know if I've missed any!)
+(Let me know if I've missed any!)
 
 _hctsa_ has been used to:
 * Assess stress-induced changes in astrocyte calcium dynamics.
