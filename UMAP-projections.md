@@ -15,10 +15,8 @@ It's available on [fighare](https://figshare.com/articles/Computed_HCTSA_matrice
 
 Thanks to <a href="https://twitter.com/chlubba">Carl Lubba</a> for doing all the computation shown here!
 
-
-
 | ![](img_umap/HCTSA_ArrowHead_N.png) | ![](img_umap/HCTSA_Car_N.png) | ![](img_umap/HCTSA_CBF_N.png) |
-| ------------- |:-------------:| -----:|
+| ------------- | ------------- | ------------- |
 |![](img_umap/HCTSA_CinCECGtorso_N.png) | ![](img_umap/HCTSA_DiatomSizeReduction_N.png)| ![](img_umap/HCTSA_ECG200_N.png)|
 |![](img_umap/HCTSA_ECGFiveDays_N.png) | ![](img_umap/HCTSA_EpilepsyX_N.png) | ![](img_umap/HCTSA_FaceAll_N.png) |
 | ![](img_umap/HCTSA_FacesUCR_N.png) | ![](img_umap/HCTSA_Fish_N.png) | ![](img_umap/HCTSA_GunPoint_N.png) |
