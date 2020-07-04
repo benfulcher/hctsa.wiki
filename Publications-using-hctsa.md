@@ -3,6 +3,8 @@ This page lists publications that have used _hctsa_
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
+    - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.07.03.186916).
 * Evaluate the underlying causes of essential tremor suppression.
   - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.06.23.165498).
 * Assess stress-induced changes in astrocyte calcium dynamics.
