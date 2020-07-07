@@ -1,4 +1,44 @@
-This page lists publications that have used _hctsa_
+This page lists scientific research publications that have used _hctsa_
+
+Where journal articles (&#x1F4D7;) are not open access, we also provide a link to the preprint (&#x1F4D9;).
+Links to Github code repositories (:octocat:) are provided where possible.
+
+### Our Research :closed_book:
+
+#### Methods papers
+
+The following publications for details of how the highly-comparative approach to time-series analysis has developed since our initial publication in 2013:
+
+* **We reduced *hctsa*'s feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
+  * [&#x1F4D7; CAnonical Time-series CHaracteristics](https://doi.org/10.1007/s10618-019-00647-x). *Data Mining and Knowledge Discovery* **33**, 1821 (2019).
+  * [:octocat: _catch22_ Code](https://github.com/chlubba/catch22).
+* **We developed a software package for highly-comparative time-series analysis, *hctsa*** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
+  * [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6).   *Cell Systems* **5**, 527 (2017).
+  * [:octocat: Code (fly)](https://github.com/benfulcher/hctsa_phenotypingFly) &
+  [:octocat: Code (worm)](https://github.com/benfulcher/hctsa_phenotypingWorm).
+* **Introduction to using features for time-series analysis**
+  * [&#x1F4D7; Feature-based time-series analysis](https://www.crcpress.com/Feature-Engineering-for-Machine-Learning-and-Data-Analytics/Dong-Liu/p/book/9781138744387).
+    *Feature Engineering for Machine Learning and Data Analytics*, CRC Press (2018).
+  * [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
+* **The behavior of thousands of time-series methods on thousands of different time series can be used to organize an interdisciplinary time-series analysis literature**
+  * [&#x1F4D7; Highly comparative time-series analysis: the empirical structure of time series and their methods](http://rsif.royalsocietypublishing.org/content/10/83/20130048.full).
+    *J. Roy. Soc. Interface* (2013).
+
+#### Applications papers
+We have used *hctsa* to:
+
+* **Distinguish targeted perturbations to mouse fMRI dynamics**
+  * [&#x1F4D7; Cortical Excitation:Inhibition Imbalance Causes Abnormal Brain Network Dynamics as Observed in Neurodevelopmental Disorders](https://academic.oup.com/cercor/advance-article/doi/10.1093/cercor/bhaa084/5823074). *Cerebral Cortex* (2020).
+  * [:octocat: Code](https://github.com/benfulcher/hctsa_DREADD).
+* **Connect structural brain connectivity to fMRI dynamics**
+  * [&#x1F4D7; Structural connectome topology relates to regional BOLD signal dynamics in the mouse brain](http://aip.scitation.org/doi/10.1063/1.4979281). *Chaos* (2017).
+  * [&#x1F4D9; Preprint](http://biorxiv.org/lookup/doi/10.1101/085514).
+* **Distinguish time-series patterns for data-mining applications**
+  * [&#x1F4D7; Highly comparative feature-based time-series classification](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425). *IEEE Trans. Knowl. Data Eng.* (2014).
+* **Classify babies with low blood pH from fetal heart rate time series**
+  * [&#x1F4D7; Highly comparative fetal heart rate analysis](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6346629). *34th Ann. Int. Conf. IEEE EMBC* (2012).
+
+### Others' Research :closed_book:
 
 (Let me know if I've missed any!)
 
