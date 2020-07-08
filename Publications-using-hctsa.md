@@ -43,6 +43,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Detecting Earthquakes in Groningen, The Netherlands.
+    - [&#x1F4D7; Conference proceedings (2020)](https://doi.org/10.3997/2214-4609.202011128).
 * Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
     - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.07.03.186916).
 * Evaluate the underlying causes of essential tremor suppression.
