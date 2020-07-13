@@ -34,5 +34,9 @@ The second, [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes 
 
 A python-based nonlinear time-series analysis and complex systems code package, [pyunicorn](http://scitation.aip.org/content/aip/journal/chaos/25/11/10.1063/1.4934554).
 
+### [`tslearn`](https://github.com/tslearn-team/tslearn)
+
+A python package for performing machine learning using time-series data, including loading datasets from the UCR/UAE repository.
+
 ### `TSFuse` (python)
 [TSFuse](https://github.com/arnedb/tsfuse) can extract features from multivariate time series.
