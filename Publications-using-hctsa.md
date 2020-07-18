@@ -30,9 +30,11 @@ We have used *hctsa* to:
 * **Distinguish targeted perturbations to mouse fMRI dynamics**
   * [&#x1F4D7; Cortical Excitation:Inhibition Imbalance Causes Abnormal Brain Network Dynamics as Observed in Neurodevelopmental Disorders](https://academic.oup.com/cercor/advance-article/doi/10.1093/cercor/bhaa084/5823074). *Cerebral Cortex* (2020).
   * [:octocat: Code](https://github.com/benfulcher/hctsa_DREADD).
-* **Connect structural brain connectivity to fMRI dynamics**
+* **Connect structural brain connectivity to fMRI dynamics (mouse)**
   * [&#x1F4D7; Structural connectome topology relates to regional BOLD signal dynamics in the mouse brain](http://aip.scitation.org/doi/10.1063/1.4979281). *Chaos* (2017).
   * [&#x1F4D9; Preprint](http://biorxiv.org/lookup/doi/10.1101/085514).
+* **Connect structural brain connectivity to fMRI dynamics (human)**
+  * [&#x1F4D9; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1101/655050). *Network Neuroscience* (2020).
 * **Distinguish time-series patterns for data-mining applications**
   * [&#x1F4D7; Highly comparative feature-based time-series classification](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425). *IEEE Trans. Knowl. Data Eng.* (2014).
 * **Classify babies with low blood pH from fetal heart rate time series**
@@ -63,6 +65,8 @@ _hctsa_ has been used to:
   - [&#x1F4D7; Paper in _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
 * Classification of heartbeats measured using single-lead ECG.
   - [&#x1F4D7;Paper in _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
+* Distinguish energy use behaviors from smart meter data.
+    - [&#x1F4D7; Paper in _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
 * Non-intrusively monitor load for appliance detection and electrical power saving in buildings.
   - [&#x1F4D7; Paper in _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
 * Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses.
