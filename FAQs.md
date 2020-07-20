@@ -1,0 +1,33 @@
+
+
+> How can I use more machine-learning algorithms rather than SVM linear only using `TS_Classify`?
+
+You can specify the classification algorithm in the `cfnParams` structure.
+You can see the options in `GiveMeCfn`.
+Typically because there is complexity in the embedding in a high-dimensional feature space, we have tried to remove complexity in the classifiers (to avoid overfitting), also for interpretability.
+You can also use `OutputToCSV` and use the hctsa data in other environments (like python), [if this route, feel free to share your python workflow [here](https://github.com/benfulcher/hctsaAnalysisPython)]
+
+> Can I perform a multivariate time series analysis using _hctsa_?
+
+_hctsa_ is designed to extracting features from a univariate time series.
+We are currently designing and implementing a multivariate version.
+In the meantime, you can either concatenate univariate features of each component of your system (e.g., using a reduced set of features, like [_catch22_](https://github.com/chlubba/catch22) to avoid massive dimensionality explosion), and perhaps add some simple pairwise dependence measures to summarize the multivariate structure.
+
+> How can i export the extracted features dataset and used it as a feature dataset
+
+Use `OutputToCSV`.
+This gives you .csv files corresponding to a given HCTSA calculation that you can analyze however you please.
+
+
+> Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia.
+
+
+Most users are within Universities with a Matlab license, so I haven't come across issues with this (and the main analysis code is licensed non-commercial anyway). But there are a couple solutions if this comes up:
+
+* Use an alternative (e.g., native R or native python) feature-extraction tool, such as those listed [here](https://github.com/benfulcher/hctsa/wiki/Related-time-series-resources).
+These have far fewer features than _hctsa_ but can get you most of the way there.
+
+* Use Matlab temporarily to derive a reduced set of useful features for your problem, and then implement them (or find non-Matlab implementations).
+This pipeline is demonstrated (and implemented) in [_catch22_](https://github.com/chlubba/catch22) and we currently have new reduced ones in development. The goal is to code them in C so they can be efficiently used in any programming language.
+
+* Also note that although it doesn't get around the license issue, you can run _hctsa_ from python using [pyopy](https://github.com/strawlab/pyopy).
