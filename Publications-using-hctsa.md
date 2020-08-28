@@ -45,6 +45,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Distinguish electromagnetic field exposure from zebrafish locomotion time series.
+    - [&#x1F4D7; Sensors (2020)](https://doi.org/10.3390/s20174818).
 * Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years.
     - [&#x1F4D7; BMC Neurology (2020)](https://doi.org/10.1186/s12883-020-01672-w).
 * Distinguish motor-evoked potentials corresponding to multiple sclerosis.
