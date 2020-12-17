@@ -34,7 +34,7 @@ We have used *hctsa* to:
   * [&#x1F4D7; Structural connectome topology relates to regional BOLD signal dynamics in the mouse brain](http://aip.scitation.org/doi/10.1063/1.4979281). *Chaos* (2017).
   * [&#x1F4D9; Preprint](http://biorxiv.org/lookup/doi/10.1101/085514).
 * **Connect structural brain connectivity to fMRI dynamics (human)**
-  * [&#x1F4D9; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1101/655050). *Network Neuroscience* (2020).
+  * [&#x1F4D7; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1101/655050). *Network Neuroscience* (2020).
 * **Distinguish time-series patterns for data-mining applications**
   * [&#x1F4D7; Highly comparative feature-based time-series classification](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425). *IEEE Trans. Knowl. Data Eng.* (2014).
 * **Classify babies with low blood pH from fetal heart rate time series**
@@ -46,36 +46,36 @@ We have used *hctsa* to:
 
 _hctsa_ has been used to:
 * Distinguish electromagnetic field exposure from zebrafish locomotion time series.
-    - [&#x1F4D7; Sensors (2020)](https://doi.org/10.3390/s20174818).
+    - [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
 * Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years.
-    - [&#x1F4D7; BMC Neurology (2020)](https://doi.org/10.1186/s12883-020-01672-w).
+    - [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
 * Distinguish motor-evoked potentials corresponding to multiple sclerosis.
-    - [&#x1F4D7; Front. Neuroinform. (2020)](https://doi.org/10.3389/fninf.2020.00028)
+    - [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
 * Detect Earthquakes in Groningen, The Netherlands.
-    - [&#x1F4D7; Conference proceedings (2020)](https://doi.org/10.3997/2214-4609.202011128).
+    - [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)]( https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
 * Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
-    - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.07.03.186916).
+    - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
 * Evaluate the underlying causes of essential tremor suppression.
-  - [&#x1F4D9; Preprint in bioRxiv (2020)](https://doi.org/10.1101/2020.06.23.165498).
+  - [&#x1F4D9; _bioRxiv_ (2020)](https://doi.org/10.1101/2020.06.23.165498).
 * Assess stress-induced changes in astrocyte calcium dynamics.
-  - [&#x1F4D7; Paper in _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
+  - [&#x1F4D7; _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
 * Assess the stress controllability of neurons from their activity time series.
-  - [&#x1F4D7; Paper in _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
+  - [&#x1F4D7; _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
 * Predicting post cardiac arrest outcomes.
-  - [&#x1F4D9; Preprint on _arXiv_ (2020)](https://arxiv.org/abs/2002.03309).
+  - [&#x1F4D9; _arXiv_ (2020)](https://arxiv.org/abs/2002.03309).
 * Recognition of hand gestures.
-  - [&#x1F4D7; Paper in _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
+  - [&#x1F4D7; _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
 * Classification of heartbeats measured using single-lead ECG.
-  - [&#x1F4D7;Paper in _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
+  - [&#x1F4D7; _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
 * Distinguish energy use behaviors from smart meter data.
-    - [&#x1F4D7; Paper in _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
+    - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
 * Non-intrusively monitor load for appliance detection and electrical power saving in buildings.
-  - [&#x1F4D7; Paper in _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
+  - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
 * Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses.
-  - [&#x1F4D7; Paper in _IEEE Transactions on Neural Systems and Rehabilitation Engineering_ (2019)](https://ieeexplore.ieee.org/abstract/document/8693868).
+  - [&#x1F4D7; _IEEE Transactions on Neural Systems and Rehabilitation Engineering_ (2019)](https://ieeexplore.ieee.org/abstract/document/8693868).
 * Assess muscles for clinical rehabilitation.
-  - [&#x1F4D7; Paper in _39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2017)](https://ieeexplore.ieee.org/abstract/document/8037372/).
+  - [&#x1F4D7; _39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2017)](https://ieeexplore.ieee.org/abstract/document/8037372/).
 * Evaluate asphalt irregularity from smartphone sensors.
-  - [&#x1F4D7; Paper in _International Symposium on Intelligent Data Analysis_ (2018)](https://link.springer.com/chapter/10.1007/978-3-319-68765-0_27).
+  - [&#x1F4D7; _International Symposium on Intelligent Data Analysis_ (2018)](https://link.springer.com/chapter/10.1007/978-3-319-68765-0_27).
 * Select features for fetal heart rate analysis using genetic algorithms.
-  - [&#x1F4D7; Paper in _Physiological Measurement_ (2014)](http://iopscience.iop.org/article/10.1088/0967-3334/35/7/1357/meta).
+  - [&#x1F4D7; _Physiological Measurement_ (2014)](http://iopscience.iop.org/article/10.1088/0967-3334/35/7/1357/meta).
