@@ -45,6 +45,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop.
+    - [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
 * Distinguish electromagnetic field exposure from zebrafish locomotion time series.
     - [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
 * Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years.
