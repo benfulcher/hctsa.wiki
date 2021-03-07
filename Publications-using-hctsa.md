@@ -45,6 +45,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+* Detect falls of elderly people using wearable sensors.
+    - [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3056441).
 * Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop.
     - [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
 * Distinguish electromagnetic field exposure from zebrafish locomotion time series.
