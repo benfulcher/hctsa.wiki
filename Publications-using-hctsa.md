@@ -56,7 +56,7 @@ _hctsa_ has been used to:
 * Distinguish motor-evoked potentials corresponding to multiple sclerosis.
     - [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
 * Detect Earthquakes in Groningen, The Netherlands.
-    - [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)]( https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
+    - [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
 * Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
     - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
 * Evaluate the underlying causes of essential tremor suppression.
