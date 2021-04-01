@@ -9,19 +9,19 @@ Links to Github code repositories (:octocat:) are provided where possible.
 
 The following publications for details of how the highly-comparative approach to time-series analysis has developed since our initial publication in 2013:
 
-* **We reduced *hctsa*'s feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
-  * [&#x1F4D7; CAnonical Time-series CHaracteristics](https://doi.org/10.1007/s10618-019-00647-x). *Data Mining and Knowledge Discovery* **33**, 1821 (2019).
-  * [:octocat: _catch22_ Code](https://github.com/chlubba/catch22).
-* **We developed a software package for highly-comparative time-series analysis, *hctsa*** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
-  * [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6).   *Cell Systems* **5**, 527 (2017).
-  * [:octocat: Code (fly)](https://github.com/benfulcher/hctsa_phenotypingFly) &
+- **We reduced *hctsa*'s feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
+  - [&#x1F4D7; CAnonical Time-series CHaracteristics](https://doi.org/10.1007/s10618-019-00647-x). *Data Mining and Knowledge Discovery* **33**, 1821 (2019).
+  - [:octocat: _catch22_ Code](https://github.com/chlubba/catch22).
+- **We developed a software package for highly-comparative time-series analysis, *hctsa*** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
+  - [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6).   *Cell Systems* **5**, 527 (2017).
+  - [:octocat: Code (fly)](https://github.com/benfulcher/hctsa_phenotypingFly) &
   [:octocat: Code (worm)](https://github.com/benfulcher/hctsa_phenotypingWorm).
-* **Introduction to using features for time-series analysis**
-  * [&#x1F4D7; Feature-based time-series analysis](https://www.crcpress.com/Feature-Engineering-for-Machine-Learning-and-Data-Analytics/Dong-Liu/p/book/9781138744387).
+- **Introduction to using features for time-series analysis**
+  - [&#x1F4D7; Feature-based time-series analysis](https://www.crcpress.com/Feature-Engineering-for-Machine-Learning-and-Data-Analytics/Dong-Liu/p/book/9781138744387).
     *Feature Engineering for Machine Learning and Data Analytics*, CRC Press (2018).
-  * [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
-* **The behavior of thousands of time-series methods on thousands of different time series can be used to organize an interdisciplinary time-series analysis literature**
-  * [&#x1F4D7; Highly comparative time-series analysis: the empirical structure of time series and their methods](http://rsif.royalsocietypublishing.org/content/10/83/20130048.full).
+  - [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
+- **The behavior of thousands of time-series methods on thousands of different time series can be used to organize an interdisciplinary time-series analysis literature**
+  - [&#x1F4D7; Highly comparative time-series analysis: the empirical structure of time series and their methods](http://rsif.royalsocietypublishing.org/content/10/83/20130048.full).
     *J. Roy. Soc. Interface* (2013).
 
 #### Applications papers
@@ -45,41 +45,43 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
-* Detect falls of elderly people using wearable sensors.
-    - [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3056441).
-* Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop.
-    - [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
-* Distinguish electromagnetic field exposure from zebrafish locomotion time series.
-    - [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
-* Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years.
-    - [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
-* Distinguish motor-evoked potentials corresponding to multiple sclerosis.
-    - [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
-* Detect Earthquakes in Groningen, The Netherlands.
-    - [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
-* Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
-    - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
-* Evaluate the underlying causes of essential tremor suppression.
+- Discover features and predictive analytics tools for mortality in the next 7 days using ubiquitous HR and SpO2 vital sign data from bedside monitors.
+  - [&#x1F4D9; _bioRxiv_ (2021)](https://doi.org/10.1101/2021.03.26.437138).
+- Detect falls of elderly people using wearable sensors.
+  - [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3056441).
+- Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop.
+  - [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
+- Distinguish electromagnetic field exposure from zebrafish locomotion time series.
+  - [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
+- Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years.
+  - [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
+- Distinguish motor-evoked potentials corresponding to multiple sclerosis.
+  - [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
+- Detect Earthquakes in Groningen, The Netherlands.
+  - [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
+- Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
+  - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
+- Evaluate the underlying causes of essential tremor suppression.
   - [&#x1F4D9; _bioRxiv_ (2020)](https://doi.org/10.1101/2020.06.23.165498).
-* Assess stress-induced changes in astrocyte calcium dynamics.
+- Assess stress-induced changes in astrocyte calcium dynamics.
   - [&#x1F4D7; _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
-* Assess the stress controllability of neurons from their activity time series.
+- Assess the stress controllability of neurons from their activity time series.
   - [&#x1F4D7; _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
-* Predicting post cardiac arrest outcomes.
+- Predicting post cardiac arrest outcomes.
   - [&#x1F4D9; _arXiv_ (2020)](https://arxiv.org/abs/2002.03309).
-* Recognition of hand gestures.
+- Recognition of hand gestures.
   - [&#x1F4D7; _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
-* Classification of heartbeats measured using single-lead ECG.
+- Classification of heartbeats measured using single-lead ECG.
   - [&#x1F4D7; _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
-* Distinguish energy use behaviors from smart meter data.
+- Distinguish energy use behaviors from smart meter data.
     - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
-* Non-intrusively monitor load for appliance detection and electrical power saving in buildings.
+- Non-intrusively monitor load for appliance detection and electrical power saving in buildings.
   - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
-* Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses.
+- Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses.
   - [&#x1F4D7; _IEEE Transactions on Neural Systems and Rehabilitation Engineering_ (2019)](https://ieeexplore.ieee.org/abstract/document/8693868).
-* Assess muscles for clinical rehabilitation.
+- Assess muscles for clinical rehabilitation.
   - [&#x1F4D7; _39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2017)](https://ieeexplore.ieee.org/abstract/document/8037372/).
-* Evaluate asphalt irregularity from smartphone sensors.
+- Evaluate asphalt irregularity from smartphone sensors.
   - [&#x1F4D7; _International Symposium on Intelligent Data Analysis_ (2018)](https://link.springer.com/chapter/10.1007/978-3-319-68765-0_27).
-* Select features for fetal heart rate analysis using genetic algorithms.
+- Select features for fetal heart rate analysis using genetic algorithms.
   - [&#x1F4D7; _Physiological Measurement_ (2014)](http://iopscience.iop.org/article/10.1088/0967-3334/35/7/1357/meta).
