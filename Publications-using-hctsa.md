@@ -45,6 +45,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has been used to:
+- Identify the biogeographic heterogeneity of mucus, lumen, and feces.
+  - [&#x1F4D7; _PNAS_ (2021)](https://doi.org/10.1073/pnas.2019336118).
 - Discover features and predictive analytics tools for mortality in the next 7 days using ubiquitous HR and SpO2 vital sign data from bedside monitors.
   - [&#x1F4D9; _bioRxiv_ (2021)](https://doi.org/10.1101/2021.03.26.437138).
 - Detect falls of elderly people using wearable sensors.
