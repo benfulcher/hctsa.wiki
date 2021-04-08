@@ -8,14 +8,6 @@ Packages and resources related to _hctsa_.
 
 Code for distributing _hctsa_ calculations on a cluster.
 
-### [`catch22`](https://github.com/chlubba/catch22)
-
-A reduced set of 22 features (trained on 93 time-series classification problems), coded in C with wrappers for use in python, R, etc.
-
-### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
-
-A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrappers for use in python, R, etc.
-
 ### [Candidate Feature Lab](https://github.com/benfulcher/CandidateFeatureLab)
 
 A repository for testing new time-series analysis algorithms for redundancy (and assessing whether to include into _hctsa_).
@@ -32,41 +24,60 @@ This excellent repository allows users to run *hctsa* software from within pytho
 
 Some preliminatry python code for analyzing the results of _hctsa_ calculations.
 
-## Other
+## Feature sets derived from _hctsa_
 
-Packages and resources related to time-series analysis, but not directly related to _hctsa_.
+### [`catch22`](https://github.com/chlubba/catch22)
 
-### Generating time-series data from synthetic models
+A reduced set of 22 features (trained on 93 time-series classification problems), coded in C with wrappers for use in python, R, etc.
 
-A Matlab repository for generating time-series data from diverse model systems is [here](https://github.com/benfulcher/TimeSeriesGeneration).
+### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
 
-### [`tsfresh`](https://github.com/blue-yonder/tsfresh)
+A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrappers for use in python, R, etc.
+
+## Feature sets developed by others
+
+### [`tsfresh`](https://github.com/blue-yonder/tsfresh) (Python)
 
 Native python time-series code to extract hundreds of time-series features, with in-built feature filtering.
-See their [paper](https://www.sciencedirect.com/science/article/pii/S0925231218304843).
+See the [paper](https://www.sciencedirect.com/science/article/pii/S0925231218304843).
 
-### `tscompdata` and `tsfeatures`
+### [`tscompdata`](https://github.com/robjhyndman/tscompdata), [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), and [`feasts`](https://feasts.tidyverts.org/) (R)
 
-These R packages are by [Rob Hyndman](https://twitter.com/robjhyndman).
-The first, [`tscompdata`](https://github.com/robjhyndman/tscompdata), makes available existing collections of time-series data for analysis.
-The second, [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes implementations of a range of time-series features.
+These are R packages for feature-based time-series analysis developed by [Rob Hyndman](https://twitter.com/robjhyndman).
 
-### [`TSFEL`](https://github.com/fraunhoferportugal/tsfel)
+- [`tscompdata`](https://github.com/robjhyndman/tscompdata), makes available existing collections of time-series data for analysis.
+- [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes implementations of a range of time-series features.
+- [`feasts`](https://feasts.tidyverts.org/) provides a collection of tools for the analysis of tidy time-series data represented as a [tsibble](https://tsibble.tidyverts.org/).
+
+### [`TSFEL`](https://github.com/fraunhoferportugal/tsfel) (Python)
 
 'Time Series Feature Extraction Library', is a python package with implementations of 60 simple time-series features (with unit tests).
 
-### [`Khiva`]((https://github.com/shapelets/khiva))
+## Other packages and resources
 
-An open-source library of efficient algorithms to analyse time series in GPU and CPU.
+Packages and resources related to time-series analysis.
 
-### [`pyunicorn`](https://github.com/pik-copan/pyunicorn)
+### Generating time-series data from synthetic models (Matlab)
+
+A Matlab repository for generating time-series data from diverse model systems is [here](https://github.com/benfulcher/TimeSeriesGeneration).
+
+
+### [`sktime`](https://sktime.org/) (Python)
+
+A unified framework for machine learning with time series.
+
+### [`Khiva`](https://github.com/shapelets/khiva) (Python)
+
+An open-source library of efficient algorithms to analyse time series using GPU and CPU.
+
+### [`pyunicorn`](https://github.com/pik-copan/pyunicorn) (Python)
 
 A python-based nonlinear time-series analysis and complex systems code package.
 See this [publication](http://scitation.aip.org/content/aip/journal/chaos/25/11/10.1063/1.4934554).
 
-### [`tslearn`](https://github.com/tslearn-team/tslearn)
+### [`tslearn`](https://github.com/tslearn-team/tslearn) (Python)
 
 A python package for performing machine learning using time-series data, including loading datasets from the UCR/UAE repository.
 
-### [`TSFuse`](https://github.com/arnedb/tsfuse)
+### [`TSFuse`](https://github.com/arnedb/tsfuse) (Python)
 A python package that can extract features from multivariate time series.
