@@ -44,7 +44,9 @@ We have used *hctsa* to:
 
 (Let me know if I've missed any!)
 
-_hctsa_ has been used to:
+_hctsa_ has also been used to:
+- Discriminate zebra finch songs in different social contexts.
+  - [&#x1F4D7; _PLoS Computational Biology_ (2021)](https://doi. org/10.1371/journal.pcbi.1008820).
 - Identify the biogeographic heterogeneity of mucus, lumen, and feces.
   - [&#x1F4D7; _PNAS_ (2021)](https://doi.org/10.1073/pnas.2019336118).
 - Discover features and predictive analytics tools for mortality in the next 7 days using ubiquitous HR and SpO2 vital sign data from bedside monitors.
