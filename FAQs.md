@@ -20,21 +20,23 @@ For example, some points to consider:
    - You may alternatively use _hctsa_ and then do feature selection or dimensionality reduction to tailor a reduced feature set to your application.
 - You may also consider adding some pairwise dependence measures to summarize the multivariate structure.
 
-#### How can i export the extracted features dataset and used it as a feature dataset
+#### How can I export the extracted features?
 
 Use `OutputToCSV`.
 This gives you .csv files corresponding to a given HCTSA calculation that you can analyze however you please.
 
 
-#### Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia.
+#### Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia?
 
 
-Most users are within Universities with a Matlab license, so I haven't come across issues with this (and the main analysis code is licensed non-commercial anyway). But there are a couple solutions if this comes up:
+Most users are within Universities with a Matlab license, so I haven't come across issues with this (and the main analysis code is licensed non-commercial anyway).
+But there are a couple solutions if this comes up:
 
-* Use an alternative (e.g., native R or native python) feature-extraction tool, such as those listed [here](https://github.com/benfulcher/hctsa/wiki/Related-time-series-resources).
-These have far fewer features than _hctsa_ but can get you most of the way there.
+-  Use an alternative (e.g., native R or native python) feature-extraction tool, such as those listed [here](https://github.com/benfulcher/hctsa/wiki/Related-time-series-resources).
+These have far fewer features than _hctsa_ but can get you some of the way there.
 
-* Use Matlab temporarily to derive a reduced set of useful features for your problem, and then implement them (or find non-Matlab implementations).
-This pipeline is demonstrated (and implemented) in [_catch22_](https://github.com/chlubba/catch22) and we currently have new reduced ones in development. The goal is to code them in C so they can be efficiently used in any programming language.
+- Use Matlab temporarily to derive a reduced set of useful features for your problem, and then implement them (or find non-Matlab implementations).
+This pipeline is demonstrated (and implemented) in [_catch22_](https://github.com/chlubba/catch22) and we currently have new reduced ones in development.
+Our goal is to code reduced feature sets in C so they can be efficiently used in any programming language.
 
-* Also note that although it doesn't get around the license issue, you can run _hctsa_ from python using [pyopy](https://github.com/strawlab/pyopy).
+- Also note that although it doesn't get around the license issue, you can run _hctsa_ from python using [pyopy](https://github.com/strawlab/pyopy).
