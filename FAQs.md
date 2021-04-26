@@ -1,25 +1,32 @@
 
 
-> How can I use more machine-learning algorithms rather than SVM linear only using `TS_Classify`?
+#### How can I use more machine-learning algorithms rather than SVM linear only using `TS_Classify`?
 
 You can specify the classification algorithm in the `cfnParams` structure.
 You can see the options in `GiveMeCfn`.
 Typically because there is complexity in the embedding in a high-dimensional feature space, we have tried to remove complexity in the classifiers (to avoid overfitting), also for interpretability.
 You can also use `OutputToCSV` and use the hctsa data in other environments (like python), [if this route, feel free to share your python workflow [here](https://github.com/benfulcher/hctsaAnalysisPython)]
 
-> Can I perform a multivariate time series analysis using _hctsa_?
+#### Can I perform a multivariate time series analysis using _hctsa_?
 
 _hctsa_ is designed to extracting features from a univariate time series.
 We are currently designing and implementing a multivariate version.
-In the meantime, you can either concatenate univariate features of each component of your system (e.g., using a reduced set of features, like [_catch22_](https://github.com/chlubba/catch22) to avoid massive dimensionality explosion), and perhaps add some simple pairwise dependence measures to summarize the multivariate structure.
 
-> How can i export the extracted features dataset and used it as a feature dataset
+In the meantime, you can incorporate both (i) univariate features of the components of the system; and (ii) features summarizing the multivariate structure of the distributed system.
+For example, some points to consider:
+
+- You could compute univariate features of each component of your system and then concatenate them to combine features of all individual time series:
+   - To do this you may consider using a reduced set of features, like [_catch22_](https://github.com/chlubba/catch22) to avoid massive dimensionality explosion.
+   - You may alternatively use _hctsa_ and then do feature selection or dimensionality reduction to tailor a reduced feature set to your application.
+- You may also consider adding some pairwise dependence measures to summarize the multivariate structure.
+
+#### How can i export the extracted features dataset and used it as a feature dataset
 
 Use `OutputToCSV`.
 This gives you .csv files corresponding to a given HCTSA calculation that you can analyze however you please.
 
 
-> Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia.
+#### Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia.
 
 
 Most users are within Universities with a Matlab license, so I haven't come across issues with this (and the main analysis code is licensed non-commercial anyway). But there are a couple solutions if this comes up:
