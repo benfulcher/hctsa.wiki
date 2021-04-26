@@ -16,14 +16,14 @@ In the meantime, you can incorporate both (i) univariate features of the compone
 For example, some points to consider:
 
 - You could compute univariate features of each component of your system and then concatenate them to combine features of all individual time series:
-   - To do this you may consider using a reduced set of features, like [_catch22_](https://github.com/chlubba/catch22) to avoid massive dimensionality explosion.
+   - To do this you may consider using a reduced set of features, like [catch22](https://github.com/chlubba/catch22) to avoid massive dimensionality explosion.
    - You may alternatively use _hctsa_ and then do feature selection or dimensionality reduction to tailor a reduced feature set to your application.
 - You may also consider adding some pairwise dependence measures to summarize the multivariate structure.
 
 #### How can I export the extracted features?
 
 Use `OutputToCSV`.
-This gives you .csv files corresponding to a given HCTSA calculation that you can analyze however you please.
+This gives you `.csv` files corresponding to a given _hctsa_ calculation that you can analyze however you please.
 
 
 #### Are there any plans to move away from Matlab (which is proprietary and thus not accessible to users perhaps outside universities) to perhaps Python/R/Julia?
@@ -36,7 +36,7 @@ But there are a couple solutions if this comes up:
 These have far fewer features than _hctsa_ but can get you some of the way there.
 
 - Use Matlab temporarily to derive a reduced set of useful features for your problem, and then implement them (or find non-Matlab implementations).
-This pipeline is demonstrated (and implemented) in [_catch22_](https://github.com/chlubba/catch22) and we currently have new reduced ones in development.
+This pipeline is demonstrated (and implemented) in [catch22](https://github.com/chlubba/catch22) and we currently have new reduced ones in development.
 Our goal is to code reduced feature sets in C so they can be efficiently used in any programming language.
 
 - Also note that although it doesn't get around the license issue, you can run _hctsa_ from python using [pyopy](https://github.com/strawlab/pyopy).
