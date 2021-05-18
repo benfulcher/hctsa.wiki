@@ -47,6 +47,7 @@ These are R packages for feature-based time-series analysis developed by [Rob Hy
 
 - [`tscompdata`](https://github.com/robjhyndman/tscompdata), makes available existing collections of time-series data for analysis.
 - [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes implementations of a range of time-series features.
+  - (there is also a python port of [`tsfeatures](https://github.com/FedericoGarza/tsfeatures)).
 - [`feasts`](https://feasts.tidyverts.org/) provides a collection of tools for the analysis of tidy time-series data represented as a [tsibble](https://tsibble.tidyverts.org/).
 
 ### [`TSFEL`](https://github.com/fraunhoferportugal/tsfel) (Python)
