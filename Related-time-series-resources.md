@@ -29,6 +29,7 @@ Some preliminatry python code for analyzing the results of _hctsa_ calculations.
 ### [`catch22`](https://github.com/chlubba/catch22)
 
 A reduced set of 22 features (trained on 93 time-series classification problems), coded in C with wrappers for use in python, R, etc.
+There is also a native R version, downloadable from CRAN, [Rcatch22](https://github.com/hendersontrent/Rcatch22).
 
 ### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
 
@@ -49,6 +50,8 @@ These are R packages for feature-based time-series analysis developed by [Rob Hy
 - [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes implementations of a range of time-series features.
   - (there is also a python port of [`tsfeatures](https://github.com/FedericoGarza/tsfeatures)).
 - [`feasts`](https://feasts.tidyverts.org/) provides a collection of tools for the analysis of tidy time-series data represented as a [tsibble](https://tsibble.tidyverts.org/).
+
+See also the [Rcatch22](https://github.com/hendersontrent/Rcatch22) feature set above (a subset of _hctsa_ features).
 
 ### [`TSFEL`](https://github.com/fraunhoferportugal/tsfel) (Python)
 
