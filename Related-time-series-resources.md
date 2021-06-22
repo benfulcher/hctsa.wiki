@@ -42,6 +42,10 @@ A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrapp
 Native python time-series code to extract hundreds of time-series features, with in-built feature filtering.
 See the [paper](https://www.sciencedirect.com/science/article/pii/S0925231218304843).
 
+### [Kats](https://github.com/facebookresearch/kats) (Python)
+
+Kats is a toolkit for analyzing time-series data in python, and includes basic feature extraction functionality.
+
 ### [`tscompdata`](https://github.com/robjhyndman/tscompdata), [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), and [`feasts`](https://feasts.tidyverts.org/) (R)
 
 These are R packages for feature-based time-series analysis developed by [Rob Hyndman](https://twitter.com/robjhyndman).
