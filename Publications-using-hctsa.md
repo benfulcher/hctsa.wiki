@@ -45,6 +45,8 @@ We have used *hctsa* to:
 (Let me know if I've missed any!)
 
 _hctsa_ has also been used to:
+- Detect seeded bearing faults on a wind turbine subjected to non-stationary wind speed
+  - [&#x1F4D7; _Proceedings of the Seventeenth International Conference on Condition Monitoring and Asset Management_ (2021)](https://ris.uni-paderborn.de/record/22507).
 - Detect falls in elderly people from accelerometer data.
   - [&#x1F4D7; _IEEE International Conference on Information and Communication Technology for Sustainable Development_ (2021)](https://doi-org/10.1109/ICICT4SD50815.2021.9396919).
 - Predict earthquakes (in the following month) from seismic indicators in Bangladesh.
