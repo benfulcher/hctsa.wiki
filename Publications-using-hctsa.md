@@ -34,7 +34,7 @@ We have used *hctsa* to:
   * [&#x1F4D7; Structural connectome topology relates to regional BOLD signal dynamics in the mouse brain](http://aip.scitation.org/doi/10.1063/1.4979281). *Chaos* (2017).
   * [&#x1F4D9; Preprint](http://biorxiv.org/lookup/doi/10.1101/085514).
 * **Connect structural brain connectivity to fMRI dynamics (human)**
-  * [&#x1F4D7; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1101/655050). *Network Neuroscience* (2020).
+  * [&#x1F4D7; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1162/netn_a_00151). *Network Neuroscience* (2020).
 * **Distinguish time-series patterns for data-mining applications**
   * [&#x1F4D7; Highly comparative feature-based time-series classification](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425). *IEEE Trans. Knowl. Data Eng.* (2014).
 * **Classify babies with low blood pH from fetal heart rate time series**
