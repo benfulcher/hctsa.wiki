@@ -35,7 +35,7 @@ There is also a native R version, downloadable from CRAN, [Rcatch22](https://git
 
 A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrappers for use in python, R, etc.
 
-## Feature sets developed by others
+## Feature-based time-series packages developed by others
 
 ### [`tsfresh`](https://github.com/blue-yonder/tsfresh) (Python)
 
@@ -46,13 +46,17 @@ See the [paper](https://www.sciencedirect.com/science/article/pii/S0925231218304
 
 Kats is a toolkit for analyzing time-series data in python, and includes basic feature extraction functionality.
 
+### [`theft`](https://github.com/hendersontrent/theft) (R)
+
+[`theft`](https://github.com/hendersontrent/theft) (Tools for Handling Extraction of Features from Time series) allows users to computate various open time-series features sets and contains associated tools for visualizing and analyzing the results.
+
 ### [`tscompdata`](https://github.com/robjhyndman/tscompdata), [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), and [`feasts`](https://feasts.tidyverts.org/) (R)
 
 These are R packages for feature-based time-series analysis developed by [Rob Hyndman](https://twitter.com/robjhyndman).
 
 - [`tscompdata`](https://github.com/robjhyndman/tscompdata), makes available existing collections of time-series data for analysis.
 - [`tsfeatures`](https://github.com/robjhyndman/tsfeatures), includes implementations of a range of time-series features.
-  - (there is also a python port of [`tsfeatures](https://github.com/FedericoGarza/tsfeatures)).
+  - (there is also a [python port of `tsfeatures`](https://github.com/FedericoGarza/tsfeatures)).
 - [`feasts`](https://feasts.tidyverts.org/) provides a collection of tools for the analysis of tidy time-series data represented as a [tsibble](https://tsibble.tidyverts.org/).
 
 See also the [Rcatch22](https://github.com/hendersontrent/Rcatch22) feature set above (a subset of _hctsa_ features).
