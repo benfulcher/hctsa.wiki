@@ -41,13 +41,14 @@ We have used *hctsa* to:
 - **Classify babies with low blood pH from fetal heart rate time series**
   - [&#x1F4D7; Highly comparative fetal heart rate analysis](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6346629). *34th Ann. Int. Conf. IEEE EMBC* (2012).
 
-
 ### Others' Research :closed_book:
 
 (Let me know if I've missed any!)
 
 _hctsa_ has also been used to:
 
+- Predict pending loss of power stability from generator response signals.
+  - [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3099459).
 - Detect seeded bearing faults on a wind turbine subjected to non-stationary wind speed
   - [&#x1F4D7; _Proceedings of the Seventeenth International Conference on Condition Monitoring and Asset Management_ (2021)](https://ris.uni-paderborn.de/record/22507).
 - Detect falls in elderly people from accelerometer data.

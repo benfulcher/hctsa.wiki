@@ -37,6 +37,8 @@ A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrapp
 
 ## Feature-based time-series packages developed by others
 
+There is a list of python-based packages for time-series analysis [here](https://github.com/MaxBenChrist/awesome_time_series_in_python) that is worth taking a look at, in addition to those packages highlighted below.
+
 ### [`tsfresh`](https://github.com/blue-yonder/tsfresh) (Python)
 
 Native python time-series code to extract hundreds of time-series features, with in-built feature filtering.
