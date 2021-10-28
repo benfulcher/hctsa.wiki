@@ -47,6 +47,10 @@ We have used *hctsa* to:
 
 _hctsa_ has also been used to:
 
+- Detect false data injection attacks into smart meters.
+  - [&#x1F4D7; _IEEE Access_ (2021)](https://www.researchgate.net/publication/355683485_Big_Data-Driven_Detection_of_False_Data_Injection_Attacks_in_Smart_Meters/references).
+- Detect falls using wearable sensors.
+  - [&#x1F4D7; _Biosensors_ (2021)](https://doi.org/10.3390/bios11080284)
 - Predict pending loss of power stability from generator response signals.
   - [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3099459).
 - Detect seeded bearing faults on a wind turbine subjected to non-stationary wind speed
@@ -88,7 +92,7 @@ _hctsa_ has also been used to:
 - Classification of heartbeats measured using single-lead ECG.
   - [&#x1F4D7; _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
 - Distinguish energy use behaviors from smart meter data.
-    - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
+  - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
 - Non-intrusively monitor load for appliance detection and electrical power saving in buildings.
   - [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
 - Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses.
