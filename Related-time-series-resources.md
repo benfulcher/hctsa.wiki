@@ -4,9 +4,10 @@ A collection of good resources for time-series analysis (including in other prog
 
 Packages and resources related to _hctsa_.
 
-### [`distributedhctsa`](https://github.com/benfulcher/distributed_hctsa)
+### Cluster computing
 
-Code for distributing _hctsa_ calculations on a cluster.
+- [`distributedhctsa`](https://github.com/benfulcher/distributed_hctsa) provides code for distributing _hctsa_ calculations across nodes of a computing cluster.
+- [`Autohctsa`](https://github.com/brendanjohnharris/Autohctsa) provides code for setting an _hctsa_ feature-extraction job running on a computing cluster without leaving your local machine (with associated Julia helper code).
 
 ### [Candidate Feature Lab](https://github.com/benfulcher/CandidateFeatureLab)
 
