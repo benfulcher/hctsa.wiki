@@ -47,6 +47,8 @@ We have used *hctsa* to:
 
 _hctsa_ has also been used to:
 
+- Prediction of post-cardiac arrest (CA) outcomes at discharge from physiological time series recorded on the first day of intensive care.
+  - [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Detection falls from wearable sensor data.
   - [&#x1F4D7; _Scientific Reports_ (2021)](https://doi.org/10.1038/s41598-021-02537-z)
 - Detect false data injection attacks into smart meters.
