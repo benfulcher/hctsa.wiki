@@ -47,6 +47,8 @@ We have used *hctsa* to:
 
 _hctsa_ has also been used to:
 
+- Detect COVID-19 from red blood cells using digital holographic microscopy.
+  - [&#x1F4D7; _Optics Express_ (2022)](https://doi.org/10.1364/OE.442321).
 - Prediction of post-cardiac arrest (CA) outcomes at discharge from physiological time series recorded on the first day of intensive care.
   - [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Detection falls from wearable sensor data.
