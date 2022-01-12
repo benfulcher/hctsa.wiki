@@ -58,7 +58,7 @@ _hctsa_ has also been used to:
 - Predict earthquakes (in the following month) from seismic indicators in Bangladesh. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3071400).
 - Discriminate zebra finch songs in different social contexts. [&#x1F4D7; _PLoS Computational Biology_ (2021)](https://doi.org/10.1371/journal.pcbi.1008820).
 - Identify the biogeographic heterogeneity of mucus, lumen, and feces. [&#x1F4D7; _PNAS_ (2021)](https://doi.org/10.1073/pnas.2019336118).
-- Predict mortality within the next 7 days using ubiquitous HR and SpO2 vital sign data from bedside monitors. [&#x1F4D9; _bioRxiv_ (2021)](https://doi.org/10.1101/2021.03.26.437138).
+- Predict mortality using HR and SpO2 vital sign data from bedside monitors. [&#x1F4D9; _bioRxiv_ (2021)](https://doi.org/10.1101/2021.03.26.437138).
 - Detect falls of elderly people using wearable sensors. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3056441).
 - Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop. [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
 - Distinguish electromagnetic field exposure from zebrafish locomotion time series. [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
