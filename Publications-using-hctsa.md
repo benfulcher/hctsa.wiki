@@ -18,28 +18,33 @@ The following publications for details of how the highly-comparative approach to
   [:octocat: Code (worm)](https://github.com/benfulcher/hctsa_phenotypingWorm).
 - **Introduction to using features for time-series analysis**
   - [&#x1F4D7; Feature-based time-series analysis](https://www.crcpress.com/Feature-Engineering-for-Machine-Learning-and-Data-Analytics/Dong-Liu/p/book/9781138744387).
-    *Feature Engineering for Machine Learning and Data Analytics*, CRC Press (2018).
+    _Feature Engineering for Machine Learning and Data Analytics_, CRC Press (2018).
   - [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
 - **The behavior of thousands of time-series methods on thousands of different time series can be used to organize an interdisciplinary time-series analysis literature**
   - [&#x1F4D7; Highly comparative time-series analysis: the empirical structure of time series and their methods](http://rsif.royalsocietypublishing.org/content/10/83/20130048.full).
-    *J. Roy. Soc. Interface* (2013).
+    _J. Roy. Soc. Interface_ (2013).
 
 #### Applications papers
 
-We have used *hctsa* to:
+We have used _hctsa_ to:
 
-- **Distinguish targeted perturbations to mouse fMRI dynamics**
-  - [&#x1F4D7; Cortical Excitation:Inhibition Imbalance Causes Abnormal Brain Network Dynamics as Observed in Neurodevelopmental Disorders](https://academic.oup.com/cercor/advance-article/doi/10.1093/cercor/bhaa084/5823074). *Cerebral Cortex* (2020).
+- Determine how striatal neuromodulation affect brain dynamics in thalamus and cortex.
+  - [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.03.11.483972v1).
+- Uncover the dynamical structure of sleep EEG.
+  - [&#x1F4D9; _bioRxiv_ (2021)](https://www.biorxiv.org/content/10.1101/2021.09.08.458981v1).
+- Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
+  - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
+- Distinguish targeted perturbations to mouse fMRI dynamics
+  - [&#x1F4D7; _Cerebral Cortex_ (2020)](https://academic.oup.com/cercor/advance-article/doi/10.1093/cercor/bhaa084/5823074).
   - [:octocat: Code](https://github.com/benfulcher/hctsa_DREADD).
-- **Connect structural brain connectivity to fMRI dynamics (mouse)**
-  - [&#x1F4D7; Structural connectome topology relates to regional BOLD signal dynamics in the mouse brain](http://aip.scitation.org/doi/10.1063/1.4979281). *Chaos* (2017).
-  - [&#x1F4D9; Preprint](http://biorxiv.org/lookup/doi/10.1101/085514).
-- **Connect structural brain connectivity to fMRI dynamics (human)**
-  - [&#x1F4D7; Timescales of spontaneous fMRI fluctuations relate to structural connectivity in the brain](https://doi.org/10.1162/netn_a_00151). *Network Neuroscience* (2020).
-- **Distinguish time-series patterns for data-mining applications**
-  - [&#x1F4D7; Highly comparative feature-based time-series classification](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425). *IEEE Trans. Knowl. Data Eng.* (2014).
-- **Classify babies with low blood pH from fetal heart rate time series**
-  - [&#x1F4D7; Highly comparative fetal heart rate analysis](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6346629). *34th Ann. Int. Conf. IEEE EMBC* (2012).
+- Connect structural brain connectivity to fMRI dynamics (mouse)
+  - [&#x1F4D7; _Chaos_ (2017)](http://aip.scitation.org/doi/10.1063/1.4979281).
+- Connect structural brain connectivity to fMRI dynamics (human)
+  - [&#x1F4D7; _Network Neuroscience_ (2020)](https://doi.org/10.1162/netn_a_00151).
+- Distinguish time-series patterns for data-mining applications
+  - [&#x1F4D7; _IEEE Trans. Knowl. Data Eng._ (2014)](http://ieeexplore.ieee.org/lpdocs/epic03/wrapper.htm?arnumber=6786425).
+- Classify babies with low blood pH from fetal heart rate time series
+  - [&#x1F4D7; _34th Ann. Int. Conf. IEEE EMBC_ (2012)](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=6346629).
 
 ### Others' Research :closed_book:
 
@@ -47,6 +52,7 @@ We have used *hctsa* to:
 
 _hctsa_ has also been used to:
 
+- Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
 - Detect COVID-19 from red blood cells using digital holographic microscopy. [&#x1F4D7; _Optics Express_ (2022)](https://doi.org/10.1364/OE.442321).
 - Prediction of post-cardiac arrest (CA) outcomes at discharge from physiological time series recorded on the first day of intensive care. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
@@ -66,7 +72,6 @@ _hctsa_ has also been used to:
 - Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years. [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
 - Distinguish motor-evoked potentials corresponding to multiple sclerosis. [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
 - Detect Earthquakes in Groningen, The Netherlands. [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
-- Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex. [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
 - Evaluate the underlying causes of essential tremor suppression. [&#x1F4D9; _bioRxiv_ (2020)](https://doi.org/10.1101/2020.06.23.165498).
 - Assess stress-induced changes in astrocyte calcium dynamics. [&#x1F4D7; _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
 - Assess the stress controllability of neurons from their activity time series. [&#x1F4D7; _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
