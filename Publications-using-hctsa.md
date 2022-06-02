@@ -9,11 +9,11 @@ Links to Github code repositories (:octocat:) are provided where possible.
 
 The following publications for details of how the highly-comparative approach to time-series analysis has developed since our initial publication in 2013:
 
-- **We reduced *hctsa*'s feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
+- **We reduced the _hctsa_ feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
   - [&#x1F4D7; CAnonical Time-series CHaracteristics](https://doi.org/10.1007/s10618-019-00647-x). *Data Mining and Knowledge Discovery* **33**, 1821 (2019).
-  - [:octocat: _catch22_ Code](https://github.com/chlubba/catch22).
-- **We developed a software package for highly-comparative time-series analysis, *hctsa*** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
-  - [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6).   *Cell Systems* **5**, 527 (2017).
+  - [:octocat: _catch22_ Code](https://github.com/DynamicsAndNeuralSystems/catch222).
+- **We developed a software package for highly-comparative time-series analysis, _hctsa_** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
+  - [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6). _Cell Systems_ **5**, 527 (2017).
   - [:octocat: Code (fly)](https://github.com/benfulcher/hctsa_phenotypingFly) &
   [:octocat: Code (worm)](https://github.com/benfulcher/hctsa_phenotypingWorm).
 - **Introduction to using features for time-series analysis**

@@ -27,7 +27,7 @@ Some preliminatry python code for analyzing the results of _hctsa_ calculations.
 
 ## Feature sets derived from _hctsa_
 
-### [`catch22`](https://github.com/chlubba/catch22)
+### [`catch22`](https://github.com/DynamicsAndNeuralSystems/catch22)
 
 A reduced set of 22 features (trained on 93 time-series classification problems), coded in C with wrappers for use in python, R, etc.
 There is also a native R version, downloadable from CRAN, [Rcatch22](https://github.com/hendersontrent/Rcatch22).
