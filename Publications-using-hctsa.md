@@ -28,6 +28,8 @@ The following publications for details of how the highly-comparative approach to
 
 We have used _hctsa_ to:
 
+- Classify stars from NASA's _Kepler_ Mission.
+  - [&#x1F4D7; _Monthly Notices of the Royal Astronomical Society_ (2022)](https://doi.org/10.1093/mnras/stac1515).
 - Determine how striatal neuromodulation affect brain dynamics in thalamus and cortex.
   - [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.03.11.483972v1).
 - Uncover the dynamical structure of sleep EEG.
@@ -52,6 +54,7 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
 - Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
 - Detect COVID-19 from red blood cells using digital holographic microscopy. [&#x1F4D7; _Optics Express_ (2022)](https://doi.org/10.1364/OE.442321).
