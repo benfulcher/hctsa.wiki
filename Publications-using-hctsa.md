@@ -37,7 +37,7 @@ We have used _hctsa_ to:
 - Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
   - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
 - Distinguish targeted perturbations to mouse fMRI dynamics
-  - [&#x1F4D7; _Cerebral Cortex_ (2020)](https://academic.oup.com/cercor/advance-article/doi/10.1093/cercor/bhaa084/5823074).
+  - [&#x1F4D7; _Cerebral Cortex_ (2020)](https://doi.org/10.1093/cercor/bhaa084).
   - [:octocat: Code](https://github.com/benfulcher/hctsa_DREADD).
 - Connect structural brain connectivity to fMRI dynamics (mouse)
   - [&#x1F4D7; _Chaos_ (2017)](http://aip.scitation.org/doi/10.1063/1.4979281).
