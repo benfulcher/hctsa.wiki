@@ -33,7 +33,7 @@ We have used _hctsa_ to:
 - Determine how striatal neuromodulation affect brain dynamics in thalamus and cortex.
   - [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.03.11.483972v1).
 - Uncover the dynamical structure of sleep EEG.
-  - [&#x1F4D9; _bioRxiv_ (2021)](https://www.biorxiv.org/content/10.1101/2021.09.08.458981v1).
+  - [&#x1F4D7; _Sleep Medicine_ (2022)](https://doi.org/10.1016/j.sleep.2022.06.013).
 - Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
   - [&#x1F4D7; _eLife_ (2020)](https://doi.org/10.7554/eLife.62116).
 - Distinguish targeted perturbations to mouse fMRI dynamics
