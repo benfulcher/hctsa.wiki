@@ -1,4 +1,5 @@
 A collection of good resources for time-series analysis (including in other programming languages like python and R) are listed here.
+See also larger collections of time-series resources, by [Lukasz Mentel](https://github.com/lmmentel/awesome-time-series) and, focused on python: [Max Christ](https://github.com/MaxBenChrist/awesome_time_series_in_python).
 
 ## _hctsa_
 
@@ -23,14 +24,13 @@ This excellent repository allows users to run *hctsa* software from within pytho
 
 ### [`hctsaAnalysisPython`](https://github.com/benfulcher/hctsaAnalysisPython)
 
-Some preliminatry python code for analyzing the results of _hctsa_ calculations.
+Some preliminary python code for analyzing the results of _hctsa_ calculations.
 
 ## Feature sets derived from _hctsa_
 
 ### [`catch22`](https://github.com/DynamicsAndNeuralSystems/catch22)
 
-A reduced set of 22 features (trained on 93 time-series classification problems), coded in C with wrappers for use in python, R, etc.
-There is also a native R version, downloadable from CRAN, [Rcatch22](https://github.com/hendersontrent/Rcatch22).
+A reduced set of 22 features (trained on 93 time-series classification problems), coded in C. There are also packages to access the features from R, [Rcatch22](https://github.com/hendersontrent/Rcatch22), python, [pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22), and Julia, [Catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
 
 ### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
 
@@ -95,4 +95,5 @@ See this [publication](http://scitation.aip.org/content/aip/journal/chaos/25/11/
 A python package for performing machine learning using time-series data, including loading datasets from the UCR/UAE repository.
 
 ### [`TSFuse`](https://github.com/arnedb/tsfuse) (Python)
+
 A python package that can extract features from multivariate time series.
