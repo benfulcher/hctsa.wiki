@@ -68,7 +68,7 @@ See also the [Rcatch22](https://github.com/hendersontrent/Rcatch22) feature set 
 
 'Time Series Feature Extraction Library', is a python package with implementations of 60 simple time-series features (with unit tests).
 
-### [`tsflex`](https://github.com/predict-idlab/tsflex)
+### [`tsflex`](https://github.com/predict-idlab/tsflex) (Python)
 
 A flexible and efficient toolkit for flexible time-series processing & feature extraction, that makes minimal assumptions about sequential data. Includes support for a range of feature sets, including tsfresh, catch22, TSFEL, and Kats.
 
