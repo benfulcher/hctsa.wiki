@@ -70,7 +70,7 @@ See also the [Rcatch22](https://github.com/hendersontrent/Rcatch22) feature set 
 
 ### [`tsflex`](https://github.com/predict-idlab/tsflex)
 
-A flexible and efficient toolkit for flexible time-series processing & feature extraction, that makes minimal assumptions about sequential data.
+A flexible and efficient toolkit for flexible time-series processing & feature extraction, that makes minimal assumptions about sequential data. Includes support for a range of feature sets, including tsfresh, catch22, TSFEL, and Kats.
 
 ## Other packages and resources
 
