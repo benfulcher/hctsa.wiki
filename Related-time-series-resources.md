@@ -1,13 +1,35 @@
 A collection of good resources for time-series analysis (including in other programming languages like python and R) are listed here.
 See also larger collections of time-series resources, by [Lukasz Mentel](https://github.com/lmmentel/awesome-time-series) and, focused on python: [Max Christ](https://github.com/MaxBenChrist/awesome_time_series_in_python).
 
+## Time-series data
+
+### _CompEngine_ :collision:
+
+[_CompEngine_](http://www.comp-engine.org) is an accompanying web resource that provides a self-organizing database of time-series data.
+It allows users to upload, explore, and compare thousands of different types of time-series data.
+This vast and growing collection of time-series data can also be downloaded.
+Go have a play, read more about it in our [&#x1F4D9; paper](https://doi.org/10.1038/s41597-020-0553-0), or watch a talk about it on [YouTube](https://youtu.be/689Nw3RS690).
+
+## Feature sets derived from _hctsa_
+
+### [`catch22`](https://github.com/DynamicsAndNeuralSystems/catch22)
+
+Is over 7000 just a few too many features for your application?
+Do you not have access to a Matlab license?
+_catch22_ has all of your faux-rhetorical questions covered.
+This reduced set of 22 features, determined through a combination of classification performance (across 93 problems) and mutual redundancy (as explained in [this &#x1F4D7; paper](https://doi.org/10.1007/s10618-019-00647-x)), is available [here](https://github.com/DynamicsAndNeuralSystems/catch22) as an efficiently coded C implementation including dedicated packages to access the features from R, [Rcatch22](https://github.com/hendersontrent/Rcatch22), python, [pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22), and Julia, [Catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
+
+### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
+
+A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrappers for use in python, R, etc.
+
 ## _hctsa_
 
 Packages and resources related to _hctsa_.
 
-### Cluster computing
+### Cluster computing :computer:
 
-- [`distributedhctsa`](https://github.com/benfulcher/distributed_hctsa) provides code for distributing _hctsa_ calculations across nodes of a computing cluster.
+- [`distributedhctsa`](https://github.com/benfulcher/distributed_hctsa) provides Matlab code for distributing _hctsa_ calculations across nodes of a computing cluster (using pbs or slurm schedulers).
 - [`Autohctsa`](https://github.com/brendanjohnharris/Autohctsa) provides code for setting an _hctsa_ feature-extraction job running on a computing cluster without leaving your local machine (with associated Julia helper code).
 
 ### [Candidate Feature Lab](https://github.com/benfulcher/CandidateFeatureLab)
@@ -25,16 +47,6 @@ This excellent repository allows users to run *hctsa* software from within pytho
 ### [`hctsaAnalysisPython`](https://github.com/benfulcher/hctsaAnalysisPython)
 
 Some preliminary python code for analyzing the results of _hctsa_ calculations.
-
-## Feature sets derived from _hctsa_
-
-### [`catch22`](https://github.com/DynamicsAndNeuralSystems/catch22)
-
-A reduced set of 22 features (trained on 93 time-series classification problems), coded in C. There are also packages to access the features from R, [Rcatch22](https://github.com/hendersontrent/Rcatch22), python, [pycatch22](https://github.com/DynamicsAndNeuralSystems/pycatch22), and Julia, [Catch22.jl](https://github.com/brendanjohnharris/Catch22.jl).
-
-### [`catchamouse16`](https://github.com/NeuralSystemsAndSignals/catchaMouse16)
-
-A reduced set of 16 features (trained on mouse fMRI data), coded in C with wrappers for use in python, R, etc.
 
 ## Feature-based time-series packages developed by others
 
