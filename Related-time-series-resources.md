@@ -82,7 +82,13 @@ See also the [Rcatch22](https://github.com/hendersontrent/Rcatch22) feature set 
 
 ### [`tsflex`](https://github.com/predict-idlab/tsflex) (Python)
 
-A flexible and efficient toolkit for flexible time-series processing & feature extraction, that makes minimal assumptions about sequential data. Includes support for a range of feature sets, including tsfresh, catch22, TSFEL, and Kats.
+A flexible and efficient toolkit for flexible time-series processing & feature extraction, that makes minimal assumptions about sequential data.
+Includes support for a range of feature sets, including tsfresh, catch22, TSFEL, and Kats.
+
+### [NeuroKit](https://github.com/neuropsychology/NeuroKit) (Python)
+
+Includes a wide range of useful signal processing tools (like power spectral densities, detrending and bandpass filtering, and empirical mode decomposition).
+It also includes estimation of complexity parameters (many entropies and correlation dimensions, see part of readme [here](https://github.com/neuropsychology/NeuroKit#complexity-entropy-fractal-dimensions-)) as well as detrended fluctuation analysis.
 
 ## Other packages and resources
 
