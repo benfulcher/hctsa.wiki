@@ -9,7 +9,7 @@ You can also use `OutputToCSV` and use the hctsa data in other environments (lik
 
 #### Can I perform a multivariate time series analysis using _hctsa_?
 
-_hctsa_ is designed to extracting features from a univariate time series.
+_hctsa_ is designed to extracting thousands of features from a single univariate time series; [pyspi](https://github.com/olivercliff/pyspi) implements hundreds of pairwise dependence measures from multivariate time series.
 
 You could incorporate both (i) univariate features of the components of the system; and (ii) features summarizing the pairwise dependence structure of the distributed system.
 
