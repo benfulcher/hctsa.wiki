@@ -9,16 +9,17 @@ You can also use `OutputToCSV` and use the hctsa data in other environments (lik
 
 #### Can I perform a multivariate time series analysis using _hctsa_?
 
-_hctsa_ is designed to extracting features from a univariate time series.
-We are currently designing and implementing a multivariate version.
+_hctsa_ is designed to extracting thousands of features from a single univariate time series; [pyspi](https://github.com/olivercliff/pyspi) implements hundreds of pairwise dependence measures from multivariate time series.
 
-In the meantime, you can incorporate both (i) univariate features of the components of the system; and (ii) features summarizing the multivariate structure of the distributed system.
+You could incorporate both (i) univariate features of the components of the system; and (ii) features summarizing the pairwise dependence structure of the distributed system.
+
 For example, some points to consider:
 
 - You could compute univariate features of each component of your system and then concatenate them to combine features of all individual time series:
    - To do this you may consider using a reduced set of features, like [catch22](https://github.com/DynamicsAndNeuralSystems/catch22) to avoid massive dimensionality explosion.
    - You may alternatively use _hctsa_ and then do feature selection or dimensionality reduction to tailor a reduced feature set to your application.
-- You may also consider adding some pairwise dependence measures to summarize the multivariate structure.
+   - You may also consider adding some pairwise dependence measures to summarize the multivariate structure, cf. [pyspi](https://github.com/olivercliff/pyspi).
+- You could compute univariate features of extracted dominant components of your multivariate system, e.g., using PCA.
 
 #### How can I export the extracted features?
 
