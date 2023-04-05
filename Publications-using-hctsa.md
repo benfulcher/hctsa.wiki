@@ -54,6 +54,9 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Classify endogenous (preictal), interictal, and seizure-like (ictal) activity from local field
+potentials (LFPs) from layers II/III of the primary somatosensory cortex of young mice (using feature selection methods from an initial pool of _hctsa_ features). [&#x1F4D9; _SciTePress_ (2023)](https://www.scitepress.org/Papers/2023/116256/).
+- Screen for COVID-19 using digital holographic microscopy. [&#x1F4D7; _Biomedical Optics Express_ (2022)](https://doi.org/10.1364/BOE.466005).
 - Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
 - Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
