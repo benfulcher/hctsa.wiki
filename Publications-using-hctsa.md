@@ -54,9 +54,12 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Compute temporal profile similarity for individual fingerprinting from human fMRI data. [&#x1F4D7; _Network Neuroscience_ (2023)](https://doi.org/10.1162/netn_a_00320).
+- Find temporal patterns for reconstructing surface soil moisture time series [&#x1F4D7; _Journal of Hydrology_ (2023)](https://doi.org/10.1016/j.jhydrol.2023.129579).
 - Extract gradients from fMRI _hctsa_ time-series features to understand the relationship between schizophrenia and nicotine dependence. [&#x1F4D7; _Cerebral Cortex_ (2023)](https://doi.org/10.1093/cercor/bhad030).
 - Classify endogenous (preictal), interictal, and seizure-like (ictal) activity from local field
 potentials (LFPs) from layers II/III of the primary somatosensory cortex of young mice (using feature selection methods from an initial pool of _hctsa_ features). [&#x1F4D9; _SciTePress_ (2023)](https://www.scitepress.org/Papers/2023/116256/).
+- Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.12.15.519769).
 - Screen for COVID-19 using digital holographic microscopy. [&#x1F4D7; _Biomedical Optics Express_ (2022)](https://doi.org/10.1364/BOE.466005).
 - Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
 - Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
