@@ -54,6 +54,8 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Identify and distinguish marmoset vocalisations from audio, using Adaboost feature selection from _hctsa_ features [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2022.11.19.517179).
+- Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
 - Compute temporal profile similarity for individual fingerprinting from human fMRI data. [&#x1F4D7; _Network Neuroscience_ (2023)](https://doi.org/10.1162/netn_a_00320).
 - Find temporal patterns for reconstructing surface soil moisture time series [&#x1F4D7; _Journal of Hydrology_ (2023)](https://doi.org/10.1016/j.jhydrol.2023.129579).
 - Extract gradients from fMRI _hctsa_ time-series features to understand the relationship between schizophrenia and nicotine dependence. [&#x1F4D7; _Cerebral Cortex_ (2023)](https://doi.org/10.1093/cercor/bhad030).
