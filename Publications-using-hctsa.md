@@ -54,6 +54,8 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Detect anger from photoplethysmography (PPG) sensors [&#x1F4D7; _Journal of NeuroEngineering and Rehabilitation_ (2023)](https://doi.org/10.1186/s12984-023-01217-5).
+- As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Detecting earthquakes from seismic recordings [&#x1F4D7; _Geophysical Prospecting_ (2023)](https://doi.org/10.1111/1365-2478.13386).
 - Identify and distinguish marmoset vocalisations from audio, using Adaboost feature selection from _hctsa_ features [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2022.11.19.517179).
 - Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
