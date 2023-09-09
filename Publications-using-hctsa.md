@@ -54,6 +54,8 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Characterize subnetworks of the frontoparietal control network from fMRI recordings. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.06.556465).
+- Diagnose a spacecraft propulsion system utilizing data provided by the Prognostics and Health Management (PHM) society, as part of the Asia-Pacific PHM conference’s data challenge, 2023. [&#x1F4D7; _Proceedings of the Asia Pacific Conference of the PHM Society_ (2023)](https://doi.org/10.36001/phmap.2023.v4i1.3596).
 - Detect anger from photoplethysmography (PPG) sensors [&#x1F4D7; _Journal of NeuroEngineering and Rehabilitation_ (2023)](https://doi.org/10.1186/s12984-023-01217-5).
 - As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Detecting earthquakes from seismic recordings [&#x1F4D7; _Geophysical Prospecting_ (2023)](https://doi.org/10.1111/1365-2478.13386).
