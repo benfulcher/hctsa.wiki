@@ -28,6 +28,8 @@ The following publications for details of how the highly-comparative approach to
 
 We have used _hctsa_ to:
 
+- Identify neurophysiological signatures of cortical micro-architecture.
+    - [&#x1F4D7; _Nature Communications_ (2023)](https://doi.org/10.1038/s41467-023-41689-6).
 - Classify stars from NASA's _Kepler_ Mission.
   - [&#x1F4D7; _Monthly Notices of the Royal Astronomical Society_ (2022)](https://doi.org/10.1093/mnras/stac1515).
 - Determine how striatal neuromodulation affect brain dynamics in thalamus and cortex.
@@ -54,6 +56,8 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
+- Detect keyhole porosity formation during laser irradiation of Ti-6Al-4V substrates. [&#x1F4D7; Additive Manufacturing (2023)](https://doi.org/10.1016/j.addma.2023.103810).
+- Extract acoustic features from social vocal accommodation in adult marmoset monkeys. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.22.559020).
 - Characterize subnetworks of the frontoparietal control network from fMRI recordings. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.06.556465).
 - Diagnose a spacecraft propulsion system utilizing data provided by the Prognostics and Health Management (PHM) society, as part of the Asia-Pacific PHM conference’s data challenge, 2023. [&#x1F4D7; _Proceedings of the Asia Pacific Conference of the PHM Society_ (2023)](https://doi.org/10.36001/phmap.2023.v4i1.3596).
 - Detect anger from photoplethysmography (PPG) sensors [&#x1F4D7; _Journal of NeuroEngineering and Rehabilitation_ (2023)](https://doi.org/10.1186/s12984-023-01217-5).
