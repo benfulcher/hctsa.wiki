@@ -33,7 +33,7 @@ We have used _hctsa_ to:
 - Classify stars from NASA's _Kepler_ Mission.
   - [&#x1F4D7; _Monthly Notices of the Royal Astronomical Society_ (2022)](https://doi.org/10.1093/mnras/stac1515).
 - Determine how striatal neuromodulation affect brain dynamics in thalamus and cortex.
-  - [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.03.11.483972v1).
+  - [&#x1F4D7; _eLife_ (2023)](https://doi.org/10.7554/eLife.78620).
 - Uncover the dynamical structure of sleep EEG.
   - [&#x1F4D7; _Sleep Medicine_ (2022)](https://doi.org/10.1016/j.sleep.2022.06.013).
 - Show how gradients of variation in time-series properties of BOLD dynamics vary with physiological variation and structural connectivity in the human neocortex.
@@ -56,52 +56,70 @@ We have used _hctsa_ to:
 
 _hctsa_ has also been used to:
 
-- Detect keyhole porosity formation during laser irradiation of Ti-6Al-4V substrates. [&#x1F4D7; Additive Manufacturing (2023)](https://doi.org/10.1016/j.addma.2023.103810).
+#### Biology
+
 - Extract acoustic features from social vocal accommodation in adult marmoset monkeys. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.22.559020).
-- Characterize subnetworks of the frontoparietal control network from fMRI recordings. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.06.556465).
-- Diagnose a spacecraft propulsion system utilizing data provided by the Prognostics and Health Management (PHM) society, as part of the Asia-Pacific PHM conference’s data challenge, 2023. [&#x1F4D7; _Proceedings of the Asia Pacific Conference of the PHM Society_ (2023)](https://doi.org/10.36001/phmap.2023.v4i1.3596).
 - Detect anger from photoplethysmography (PPG) sensors [&#x1F4D7; _Journal of NeuroEngineering and Rehabilitation_ (2023)](https://doi.org/10.1186/s12984-023-01217-5).
-- As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
-- Detecting earthquakes from seismic recordings [&#x1F4D7; _Geophysical Prospecting_ (2023)](https://doi.org/10.1111/1365-2478.13386).
 - Identify and distinguish marmoset vocalisations from audio, using Adaboost feature selection from _hctsa_ features [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2022.11.19.517179).
+- Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.12.15.519769).
+- Discriminate zebra finch songs in different social contexts. [&#x1F4D7; _PLoS Computational Biology_ (2021)](https://doi.org/10.1371/journal.pcbi.1008820).
+- Distinguish electromagnetic field exposure from zebrafish locomotion time series. [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
+
+#### Cellular Neuroscience
+
+- Assess stress-induced changes in astrocyte calcium dynamics. [&#x1F4D7; _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
+- Assess the stress controllability of neurons from their activity time series. [&#x1F4D7; _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
+
+#### Neuroimaging
+
+- As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
 - Compute temporal profile similarity for individual fingerprinting from human fMRI data. [&#x1F4D7; _Network Neuroscience_ (2023)](https://doi.org/10.1162/netn_a_00320).
-- Find temporal patterns for reconstructing surface soil moisture time series [&#x1F4D7; _Journal of Hydrology_ (2023)](https://doi.org/10.1016/j.jhydrol.2023.129579).
 - Extract gradients from fMRI _hctsa_ time-series features to understand the relationship between schizophrenia and nicotine dependence. [&#x1F4D7; _Cerebral Cortex_ (2023)](https://doi.org/10.1093/cercor/bhad030).
 - Classify endogenous (preictal), interictal, and seizure-like (ictal) activity from local field
 potentials (LFPs) from layers II/III of the primary somatosensory cortex of young mice (using feature selection methods from an initial pool of _hctsa_ features). [&#x1F4D9; _SciTePress_ (2023)](https://www.scitepress.org/Papers/2023/116256/).
-- Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.12.15.519769).
-- Screen for COVID-19 using digital holographic microscopy. [&#x1F4D7; _Biomedical Optics Express_ (2022)](https://doi.org/10.1364/BOE.466005).
-- Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
-- Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
+- Characterize subnetworks of the frontoparietal control network from fMRI recordings. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.06.556465).
+- Distinguish motor-evoked potentials corresponding to multiple sclerosis. [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028).
+- Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years. [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
+- Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses. [&#x1F4D7; _IEEE Transactions on Neural Systems and Rehabilitation Engineering_ (2019)](https://ieeexplore.ieee.org/abstract/document/8693868).
+
+#### Medicine—General
+
+- Predicting post cardiac arrest outcomes. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2022)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
-- Detect COVID-19 from red blood cells using digital holographic microscopy. [&#x1F4D7; _Optics Express_ (2022)](https://doi.org/10.1364/OE.442321).
 - Prediction of post-cardiac arrest (CA) outcomes at discharge from physiological time series recorded on the first day of intensive care. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
-- Detection falls from wearable sensor data. [&#x1F4D7; _Scientific Reports_ (2021)](https://doi.org/10.1038/s41598-021-02537-z)
-- Detect false data injection attacks into smart meters. [&#x1F4D7; _IEEE Access_ (2021)](https://www.researchgate.net/publication/355683485_Big_Data-Driven_Detection_of_False_Data_Injection_Attacks_in_Smart_Meters/references).
-- Detect falls using wearable sensors. [&#x1F4D7; _Biosensors_ (2021)](https://doi.org/10.3390/bios11080284)
-- Predict pending loss of power stability from generator response signals. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3099459).
-- Detect seeded bearing faults on a wind turbine subjected to non-stationary wind speed [&#x1F4D7; _Proceedings of the Seventeenth International Conference on Condition Monitoring and Asset Management_ (2021)](https://ris.uni-paderborn.de/record/22507).
+- Detect falls from wearable sensor data. [&#x1F4D7; _Scientific Reports_ (2021)](https://doi.org/10.1038/s41598-021-02537-z).
+- Detect falls from wearable sensor data. [&#x1F4D7; _Biosensors_ (2021)](https://doi.org/10.3390/bios11080284).
 - Detect falls in elderly people from accelerometer data. [&#x1F4D7; _IEEE International Conference on Information and Communication Technology for Sustainable Development_ (2021)](https://doi-org/10.1109/ICICT4SD50815.2021.9396919).
-- Predict earthquakes (in the following month) from seismic indicators in Bangladesh. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3071400).
-- Discriminate zebra finch songs in different social contexts. [&#x1F4D7; _PLoS Computational Biology_ (2021)](https://doi.org/10.1371/journal.pcbi.1008820).
-- Identify the biogeographic heterogeneity of mucus, lumen, and feces. [&#x1F4D7; _PNAS_ (2021)](https://doi.org/10.1073/pnas.2019336118).
-- Predict mortality using HR and SpO2 vital sign data from bedside monitors. [&#x1F4D9; _bioRxiv_ (2021)](https://doi.org/10.1101/2021.03.26.437138).
 - Detect falls of elderly people using wearable sensors. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3056441).
 - Demonstrate that the suppression of essential tremor is due to a disruption of oscillations in the olivocerebellar loop. [&#x1F4D7; _Nature Communications_ (2021)](https://doi.org/10.1038/s41467-020-20581-7).
-- Distinguish electromagnetic field exposure from zebrafish locomotion time series. [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
-- Find time-series properties of motor-evoked potentials that predict multiple sclerosis progression after two years. [&#x1F4D7; _BMC Neurology_ (2020)](https://doi.org/10.1186/s12883-020-01672-w).
-- Distinguish motor-evoked potentials corresponding to multiple sclerosis. [&#x1F4D7; _Front. Neuroinform._ (2020)](https://doi.org/10.3389/fninf.2020.00028)
-- Detect Earthquakes in Groningen, The Netherlands. [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
-- Evaluate the underlying causes of essential tremor suppression. [&#x1F4D9; _bioRxiv_ (2020)](https://doi.org/10.1101/2020.06.23.165498).
-- Assess stress-induced changes in astrocyte calcium dynamics. [&#x1F4D7; _Nature Communications_ (2020)](https://www.nature.com/articles/s41467-020-15778-9).
-- Assess the stress controllability of neurons from their activity time series. [&#x1F4D7; _Nature Neuroscience_ (2020)](https://www.nature.com/articles/s41593-020-0591-0).
-- Predicting post cardiac arrest outcomes. [&#x1F4D9; _arXiv_ (2020)](https://arxiv.org/abs/2002.03309).
-- Recognize hand gestures. [&#x1F4D7; _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
 - Classify heartbeats measured using single-lead ECG. [&#x1F4D7; _IEEE 42nd International Convention on Information and Communication Technology, Electronics and Microelectronics (MIPRO)_ (2019)](https://ieeexplore.ieee.org/abstract/document/8757135).
+- Assess muscles for clinical rehabilitation. [&#x1F4D7; _39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2017)](https://ieeexplore.ieee.org/abstract/document/8037372/).
+- Select features for fetal heart rate analysis using genetic algorithms. [&#x1F4D7; _Physiological Measurement_ (2014)](http://iopscience.iop.org/article/10.1088/0967-3334/35/7/1357/meta).
+
+#### Medicine—Pathology
+
+- Screen for COVID-19 using digital holographic microscopy. [&#x1F4D7; _Biomedical Optics Express_ (2022)](https://doi.org/10.1364/BOE.466005).
+- Detect COVID-19 from red blood cells using digital holographic microscopy. [&#x1F4D7; _Optics Express_ (2022)](https://doi.org/10.1364/OE.442321).
+- Identify the biogeographic heterogeneity of mucus, lumen, and feces. [&#x1F4D7; _PNAS_ (2021)](https://doi.org/10.1073/pnas.2019336118).
+
+#### Engineering
+
+- Detect keyhole porosity formation during laser irradiation of Ti-6Al-4V substrates. [&#x1F4D7; Additive Manufacturing (2023)](https://doi.org/10.1016/j.addma.2023.103810).
+- Diagnose a spacecraft propulsion system utilizing data provided by the Prognostics and Health Management (PHM) society, as part of the Asia-Pacific PHM conference’s data challenge, 2023. [&#x1F4D7; _Proceedings of the Asia Pacific Conference of the PHM Society_ (2023)](https://doi.org/10.36001/phmap.2023.v4i1.3596).
+- Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
+- Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
+- Detect false data injection attacks into smart meters. [&#x1F4D7; _IEEE Access_ (2021)](https://www.researchgate.net/publication/355683485_Big_Data-Driven_Detection_of_False_Data_Injection_Attacks_in_Smart_Meters/references).
+- Predict pending loss of power stability from generator response signals. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3099459).
+- Detect seeded bearing faults on a wind turbine subjected to non-stationary wind speed [&#x1F4D7; _Proceedings of the Seventeenth International Conference on Condition Monitoring and Asset Management_ (2021)](https://ris.uni-paderborn.de/record/22507).
+- Recognize hand gestures. [&#x1F4D7; _PLoS ONE_ (2020)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0227039).
 - Distinguish energy use behaviors from smart meter data. [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.07.019).
 - Non-intrusively monitor load for appliance detection and electrical power saving in buildings. [&#x1F4D7; _Energy and Buildings_ (2019)](https://doi.org/10.1016/j.enbuild.2019.05.028).
-- Detect mild cognitive impairment using single-channel EEG to measure speech-evoked brain responses. [&#x1F4D7; _IEEE Transactions on Neural Systems and Rehabilitation Engineering_ (2019)](https://ieeexplore.ieee.org/abstract/document/8693868).
-- Assess muscles for clinical rehabilitation. [&#x1F4D7; _39th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2017)](https://ieeexplore.ieee.org/abstract/document/8037372/).
 - Evaluate asphalt irregularity from smartphone sensors. [&#x1F4D7; _International Symposium on Intelligent Data Analysis_ (2018)](https://link.springer.com/chapter/10.1007/978-3-319-68765-0_27).
-- Select features for fetal heart rate analysis using genetic algorithms. [&#x1F4D7; _Physiological Measurement_ (2014)](http://iopscience.iop.org/article/10.1088/0967-3334/35/7/1357/meta).
+
+#### Geoscience
+
+- Detecting earthquakes from seismic recordings [&#x1F4D7; _Geophysical Prospecting_ (2023)](https://doi.org/10.1111/1365-2478.13386).
+- Find temporal patterns for reconstructing surface soil moisture time series [&#x1F4D7; _Journal of Hydrology_ (2023)](https://doi.org/10.1016/j.jhydrol.2023.129579).
+- Predict earthquakes (in the following month) from seismic indicators in Bangladesh. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3071400).
+- Detect earthquakes in Groningen, The Netherlands. [&#x1F4D7; _82nd EAGE Annual Conference & Exhibition Workshop Programme_ (2020)](https://www.earthdoc.org/content/papers/10.3997/2214-4609.202011128).
