@@ -28,6 +28,8 @@ The following publications for details of how the highly-comparative approach to
 
 We have used _hctsa_ to:
 
+- Distinguish meditators from non-meditators from 30s of resting-state EEG data.
+    - [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.06.23.546355).
 - Identify neurophysiological signatures of cortical micro-architecture.
     - [&#x1F4D7; _Nature Communications_ (2023)](https://doi.org/10.1038/s41467-023-41689-6).
 - Classify stars from NASA's _Kepler_ Mission.
