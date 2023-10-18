@@ -74,6 +74,7 @@ _hctsa_ has also been used to:
 
 #### Neuroimaging
 
+- To capture a distinctive fingerprint of a individual's resting-state fMRI data. [&#x1F4D9; _ResearchSquare_ (2023)](https://www.researchsquare.com/article/rs-3344208/v1).
 - As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
 - Compute temporal profile similarity for individual fingerprinting from human fMRI data. [&#x1F4D7; _Network Neuroscience_ (2023)](https://doi.org/10.1162/netn_a_00320).
