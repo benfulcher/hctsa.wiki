@@ -62,7 +62,7 @@ _hctsa_ has also been used to:
 
 - Extract acoustic features from social vocal accommodation in adult marmoset monkeys. [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.09.22.559020).
 - Detect anger from photoplethysmography (PPG) sensors [&#x1F4D7; _Journal of NeuroEngineering and Rehabilitation_ (2023)](https://doi.org/10.1186/s12984-023-01217-5).
-- Identify and distinguish marmoset vocalisations from audio, using Adaboost feature selection from _hctsa_ features [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2022.11.19.517179).
+- Identify and distinguish marmoset vocalisations from audio, using Adaboost feature selection from _hctsa_ features [&#x1F4D7; _J. Roy. Soc. Interface_ (2023)](https://doi.org/10.1098/rsif.2023.0399).
 - Track _Drosophila_ in real time for high-throughput behavioral phenotyping. [&#x1F4D9; _bioRxiv_ (2022)](https://www.biorxiv.org/content/10.1101/2022.12.15.519769).
 - Discriminate zebra finch songs in different social contexts. [&#x1F4D7; _PLoS Computational Biology_ (2021)](https://doi.org/10.1371/journal.pcbi.1008820).
 - Distinguish electromagnetic field exposure from zebrafish locomotion time series. [&#x1F4D7; _Sensors_ (2020)](https://doi.org/10.3390/s20174818).
