@@ -7,20 +7,21 @@ Links to Github code repositories (:octocat:) are provided where possible.
 
 #### Methods papers
 
-The following publications for details of how the highly-comparative approach to time-series analysis has developed since our initial publication in 2013:
+The following publications for details of how the highly-comparative approach to time-series analysis has developed since our initial publication in 2013.
+We:
 
-- **We reduced the _hctsa_ feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
+- **Reduced the _hctsa_ feature library down to a reduced set of 22 efficiently coded features: _catch22_**.
   - [&#x1F4D7; CAnonical Time-series CHaracteristics](https://doi.org/10.1007/s10618-019-00647-x). *Data Mining and Knowledge Discovery* **33**, 1821 (2019).
   - [:octocat: _catch22_ Code](https://github.com/DynamicsAndNeuralSystems/catch222).
-- **We developed a software package for highly-comparative time-series analysis, _hctsa_** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
+- **Developed a software package for highly-comparative time-series analysis, _hctsa_** (includes applications to high throughput phenotyping of _C. Elegans_ and Drosophila movement time series).
   - [&#x1F4D7; _hctsa_: A Computational Framework for Automated Time-Series Phenotyping Using Massive Feature Extraction](http://www.cell.com/cell-systems/fulltext/S2405-4712\(17\)30438-6). _Cell Systems_ **5**, 527 (2017).
   - [:octocat: Code (fly)](https://github.com/benfulcher/hctsa_phenotypingFly) &
   [:octocat: Code (worm)](https://github.com/benfulcher/hctsa_phenotypingWorm).
-- **Introduction to using features for time-series analysis**
+- **Introduced the feature-based time-series analysis methodology**
   - [&#x1F4D7; Feature-based time-series analysis](https://www.crcpress.com/Feature-Engineering-for-Machine-Learning-and-Data-Analytics/Dong-Liu/p/book/9781138744387).
     _Feature Engineering for Machine Learning and Data Analytics_, CRC Press (2018).
-  - [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
-- **The behavior of thousands of time-series methods on thousands of different time series can be used to organize an interdisciplinary time-series analysis literature**
+    [&#x1F4D9; Preprint](https://arxiv.org/abs/1709.08055).
+- **Showed that the behavior of thousands of time-series methods on thousands of different time series can be used to organize the interdisciplinary time-series analysis literature**
   - [&#x1F4D7; Highly comparative time-series analysis: the empirical structure of time series and their methods](http://rsif.royalsocietypublishing.org/content/10/83/20130048.full).
     _J. Roy. Soc. Interface_ (2013).
 
@@ -28,6 +29,8 @@ The following publications for details of how the highly-comparative approach to
 
 We have used _hctsa_ to:
 
+- Predict individual response to rTMS depression treatment from EEG data.
+    - [&#x1F4D9; _medRxiv_ (2023)](https://doi.org/10.1101/2023.10.24.23297492).
 - Distinguish meditators from non-meditators from 30s of resting-state EEG data.
     - [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.06.23.546355).
 - Identify neurophysiological signatures of cortical micro-architecture.
@@ -88,9 +91,10 @@ potentials (LFPs) from layers II/III of the primary somatosensory cortex of youn
 
 #### Medicine—General
 
+- Identify novel heart-rate variability metrics, including `RobustSD`, to create a parsimonious model for cerebral palsy prediction in preterm neonatal intensive care unit patients. [&#x1F4D7; _Pediatric Research_ (2023)](https://www.nature.com/articles/s41390-023-02853-2).
 - Predicting post cardiac arrest outcomes. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2022)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
-- Prediction of post-cardiac arrest (CA) outcomes at discharge from physiological time series recorded on the first day of intensive care. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
+- Prediction of post-cardiac arrest outcomes at discharge from physiological time series recorded on the first day of intensive care. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2021)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Detect falls from wearable sensor data. [&#x1F4D7; _Scientific Reports_ (2021)](https://doi.org/10.1038/s41598-021-02537-z).
 - Detect falls from wearable sensor data. [&#x1F4D7; _Biosensors_ (2021)](https://doi.org/10.3390/bios11080284).
 - Detect falls in elderly people from accelerometer data. [&#x1F4D7; _IEEE International Conference on Information and Communication Technology for Sustainable Development_ (2021)](https://doi-org/10.1109/ICICT4SD50815.2021.9396919).
