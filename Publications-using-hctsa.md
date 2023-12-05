@@ -77,7 +77,7 @@ _hctsa_ has also been used to:
 
 #### Neuroimaging
 
-- To capture a distinctive fingerprint of a individual's resting-state fMRI data. [&#x1F4D9; _ResearchSquare_ (2023)](https://www.researchsquare.com/article/rs-3344208/v1).
+- Capture a distinctive fingerprint of a individual's resting-state fMRI data. [&#x1F4D9; _ResearchSquare_ (2023)](https://www.researchsquare.com/article/rs-3344208/v1).
 - As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
 - Compute temporal profile similarity for individual fingerprinting from human fMRI data. [&#x1F4D7; _Network Neuroscience_ (2023)](https://doi.org/10.1162/netn_a_00320).
@@ -114,7 +114,7 @@ potentials (LFPs) from layers II/III of the primary somatosensory cortex of youn
 
 - Detect keyhole porosity formation during laser irradiation of Ti-6Al-4V substrates. [&#x1F4D7; Additive Manufacturing (2023)](https://doi.org/10.1016/j.addma.2023.103810).
 - Diagnose a spacecraft propulsion system utilizing data provided by the Prognostics and Health Management (PHM) society, as part of the Asia-Pacific PHM conference’s data challenge, 2023. [&#x1F4D7; _Proceedings of the Asia Pacific Conference of the PHM Society_ (2023)](https://doi.org/10.36001/phmap.2023.v4i1.3596).
-- Identifying keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
+- Identify keyhole pores in a laser powder-bed fusion process using acoustic and inline pyrometry time series. [&#x1F4D7; _Journal of Materials Processing Technology_ (2022)](https://doi.org/10.1016/j.jmatprotec.2022.117656).
 - Identify faults in a large-scale industrial process. [_PhD Thesis_](https://hdl.handle.net/1721.1/139296).
 - Detect false data injection attacks into smart meters. [&#x1F4D7; _IEEE Access_ (2021)](https://www.researchgate.net/publication/355683485_Big_Data-Driven_Detection_of_False_Data_Injection_Attacks_in_Smart_Meters/references).
 - Predict pending loss of power stability from generator response signals. [&#x1F4D7; _IEEE Access_ (2021)](https://doi.org/10.1109/ACCESS.2021.3099459).
