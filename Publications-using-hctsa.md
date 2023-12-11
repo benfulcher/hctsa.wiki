@@ -32,7 +32,7 @@ We have used _hctsa_ to:
 - Predict individual response to rTMS depression treatment from EEG data.
     - [&#x1F4D9; _medRxiv_ (2023)](https://doi.org/10.1101/2023.10.24.23297492).
 - Distinguish meditators from non-meditators from 30s of resting-state EEG data.
-    - [&#x1F4D9; _bioRxiv_ (2023)](https://doi.org/10.1101/2023.06.23.546355).
+    - [&#x1F4D7; _Neural Networks_ (2023)](https://doi.org/10.1016/j.neunet.2023.12.007).
 - Identify neurophysiological signatures of cortical micro-architecture.
     - [&#x1F4D7; _Nature Communications_ (2023)](https://doi.org/10.1038/s41467-023-41689-6).
 - Classify stars from NASA's _Kepler_ Mission.
