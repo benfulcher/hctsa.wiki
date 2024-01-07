@@ -77,6 +77,9 @@ _hctsa_ has also been used to:
 
 #### Neuroimaging
 
+- Extract EEG markers of cognitive decline. [&#x1F4D7; _npj Aging_ (2024)](https://doi.org/10.1038/s41514-023-00129-x).
+- Detect EEG markers of seizure disorders. [&#x1F4D7; _Brain Communications_ (2023)](https://doi.org/10.1093/braincomms/fcad330).
+- Estimate brain age in children from EEG. [&#x1F4D7; _45th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2023)](https://ieeexplore.ieee.org/abstract/document/10340663)
 - Capture a distinctive fingerprint of a individual's resting-state fMRI data. [&#x1F4D9; _ResearchSquare_ (2023)](https://www.researchsquare.com/article/rs-3344208/v1).
 - As a partial source of features for building a cognitive assessment model from resting-state EEG [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3119061/v1).
 - Identify methamphetamine users from EEG time series [&#x1F4D9; _ResearchSquare_ (2023)](https://doi.org/10.21203/rs.3.rs-3052453/v1).
