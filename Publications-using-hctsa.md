@@ -94,6 +94,7 @@ potentials (LFPs) from layers II/III of the primary somatosensory cortex of youn
 
 #### Medicine—General
 
+- Identify physiological features predictive of respiratory outcomes in extremely pre-term infants from bedside monitor data. [&#x1F4D9; _MedRxiv_ (2024)](https://www.medrxiv.org/content/10.1101/2024.01.24.24301724v1)
 - Identify novel heart-rate variability metrics, including `RobustSD`, to create a parsimonious model for cerebral palsy prediction in preterm neonatal intensive care unit patients. [&#x1F4D7; _Pediatric Research_ (2023)](https://www.nature.com/articles/s41390-023-02853-2).
 - Predicting post cardiac arrest outcomes. [&#x1F4D7; _Anaesthesia Critical Care & Pain Medicine_ (2022)](https://doi.org/10.1016/j.accpm.2021.101015).
 - Discover signatures of fatal neonatal illness from vital signs. [&#x1F4D7; _npj Digital Medicine_ (2022)](https://doi.org/10.1038/s41746-021-00551-z).
