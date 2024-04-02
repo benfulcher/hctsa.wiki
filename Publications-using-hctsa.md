@@ -96,6 +96,7 @@ potentials (LFPs) from layers II/III of the primary somatosensory cortex of youn
 
 #### Medicine—General
 
+- Differentiate tremor disorders using massive feature extraction, outperforming the best traditional tremor statistic. [&#x1F4D9; _MedRxiv_ (2024)](https://www.medrxiv.org/content/10.1101/2024.03.14.24303988).
 - Identify sepsis in very low birth weight (<1.5kg) infants from heart rate signals, identifying heart rate characteristics of reduced variability and transient decelerations. [&#x1F4D9; _MedRxiv_ (2024)](https://www.medrxiv.org/content/10.1101/2024.02.03.24302230v1)
 - Identify physiological features predictive of respiratory outcomes in extremely pre-term infants from bedside monitor data. [&#x1F4D9; _MedRxiv_ (2024)](https://www.medrxiv.org/content/10.1101/2024.01.24.24301724v1)
 - Identify novel heart-rate variability metrics, including `RobustSD`, to create a parsimonious model for cerebral palsy prediction in preterm neonatal intensive care unit patients. [&#x1F4D7; _Pediatric Research_ (2023)](https://www.nature.com/articles/s41390-023-02853-2).
