@@ -79,6 +79,7 @@ _hctsa_ has also been used to:
 
 #### Neuroimaging
 
+- Understand changes in fMRI brain dynamics in patients with epilepsy [&#x1F4D7; _Communications Biology_ (2024)](https://www.nature.com/articles/s42003-024-05819-0).
 - Extract EEG markers of cognitive decline. [&#x1F4D7; _npj Aging_ (2024)](https://doi.org/10.1038/s41514-023-00129-x).
 - Detect EEG markers of seizure disorders. [&#x1F4D7; _Brain Communications_ (2023)](https://doi.org/10.1093/braincomms/fcad330).
 - Estimate brain age in children from EEG. [&#x1F4D7; _45th Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)_ (2023)](https://ieeexplore.ieee.org/abstract/document/10340663)
